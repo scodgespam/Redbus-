@@ -23,8 +23,8 @@ val managerVersionCode = rootProject.extra["managerVersionCode"] as Int
 val managerVersionName = rootProject.extra["managerVersionName"] as String
 
 val isPrBuild = project.findProperty("IS_PR_BUILD")?.toString()?.toBoolean() ?: false
-val defaultManagerPackageName = if (isPrBuild) "me.weishu.kernelsu.pr" else "com.arun.scodge"
-val defaultManagerName = if (isPrBuild) "KernelSU PR" else "ArunSU"
+val defaultManagerPackageName = if (isPrBuild) "me.weishu.kernelsu.pr" else "com.redbus"
+val defaultManagerName = if (isPrBuild) "KernelSU PR" else "Redbus"
 val managerPackageName = project.findProperty("KSU_PACKAGE_NAME")?.toString() ?: defaultManagerPackageName
 val managerName = project.findProperty("KSU_NAME")?.toString() ?: defaultManagerName
 
